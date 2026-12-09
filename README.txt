@@ -119,3 +119,6 @@ Serial terminal settings
   Example: 0305 selects row 3, column 5 (internal row 2, column 4).
   Wait until a full display and prompt have finished before entering a command.
   High scores are volatile registers, not permanent storage.
+
+YOUTUBE Vedio
+https://youtu.be/4smYv8r2Zu0
